@@ -1,0 +1,277 @@
+[
+    {
+        "order_id": "ORD-8001",
+        "customer_name": "Burt",
+        "order_type": "Dine-in",
+        "table_number": 1,
+        "waiter_name": "Shelby",
+        "order_date": "05.12.2026",
+        "order_time": "12:00",
+        "status": "Completed",
+        "payment_method": "Card",
+        "discount_percent": 0,
+        "tip_amount": 3.0,
+        "items": [
+            {"dish": "Crimson Velvet Steak", "category": "Main Course", "quantity": 1, "price": 28.00},
+            {"dish": "Amber Fields Lemonade", "category": "Beverage", "quantity": 2, "price": 4.00}
+        ]
+    },
+    {
+        "order_id": "ORD-8002",
+        "customer_name": "Lincoln",
+        "order_type": "Dine-in",
+        "table_number": 2,
+        "waiter_name": "Marty",
+        "order_date": "05.12.2026",
+        "order_time": "12:30",
+        "status": "Completed",
+        "payment_method": "Cash",
+        "discount_percent": 0,
+        "tip_amount": 2.0,
+        "items": [
+            {"dish": "Golden Harvest Pasta", "category": "Main Course", "quantity": 2, "price": 16.50},
+            {"dish": "Sunset Grove Salad", "category": "Appetizer", "quantity": 1, "price": 9.50}
+        ]
+    },
+    {
+        "order_id": "ORD-8003",
+        "customer_name": "Dania",
+        "order_type": "Takeaway",
+        "table_number": null,
+        "waiter_name": null,
+        "order_date": "05.12.2026",
+        "order_time": "13:00",
+        "status": "Completed",
+        "payment_method": "Card",
+        "discount_percent": 10,
+        "tip_amount": 0.0,
+        "items": [
+            {"dish": "Misty Harbor Salmon", "category": "Main Course", "quantity": 1, "price": 24.00},
+            {"dish": "Copper Kettle Coffee", "category": "Beverage", "quantity": 1, "price": 3.50}
+        ]
+    },
+    {
+        "order_id": "ORD-8004",
+        "customer_name": "Ronnie",
+        "order_type": "Dine-in",
+        "table_number": 3,
+        "waiter_name": "Donn",
+        "order_date": "05.12.2026",
+        "order_time": "13:30",
+        "status": "Completed",
+        "payment_method": "Card",
+        "discount_percent": 0,
+        "tip_amount": 4.5,
+        "items": [
+            {"dish": "Midnight Truffle Risotto", "category": "Main Course", "quantity": 1, "price": 19.00},
+            {"dish": "Velvet Ember Soup", "category": "Appetizer", "quantity": 1, "price": 8.00},
+            {"dish": "Ivory Peak Cheesecake", "category": "Dessert", "quantity": 1, "price": 7.00}
+        ]
+    },
+    {
+        "order_id": "ORD-8005",
+        "customer_name": "Emile",
+        "order_type": "Delivery",
+        "table_number": null,
+        "waiter_name": null,
+        "order_date": "05.12.2026",
+        "order_time": "18:00",
+        "status": "Completed",
+        "payment_method": "Card",
+        "discount_percent": 0,
+        "tip_amount": 0.0,
+        "items": [
+            {"dish": "Crimson Velvet Steak", "category": "Main Course", "quantity": 1, "price": 28.00},
+            {"dish": "Amber Orchard Tiramisu", "category": "Dessert", "quantity": 1, "price": 7.50}
+        ]
+    },
+    {
+        "order_id": "ORD-8006",
+        "customer_name": "Dollie",
+        "order_type": "Dine-in",
+        "table_number": 1,
+        "waiter_name": "Kay",
+        "order_date": "05.12.2026",
+        "order_time": "14:00",
+        "status": "Completed",
+        "payment_method": "Cash",
+        "discount_percent": 0,
+        "tip_amount": 1.5,
+        "items": [
+            {"dish": "Sunset Grove Salad", "category": "Appetizer", "quantity": 2, "price": 9.50},
+            {"dish": "Northern Mist Tea", "category": "Beverage", "quantity": 2, "price": 3.00}
+        ]
+    },
+    {
+        "order_id": "ORD-8007",
+        "customer_name": "Eura",
+        "order_type": "Dine-in",
+        "table_number": 2,
+        "waiter_name": "Jere",
+        "order_date": "05.12.2026",
+        "order_time": "14:30",
+        "status": "Canceled",
+        "payment_method": "Card",
+        "discount_percent": 0,
+        "tip_amount": 0.0,
+        "items": [
+            {"dish": "Golden Harvest Pasta", "category": "Main Course", "quantity": 1, "price": 16.50}
+        ]
+    },
+    {
+        "order_id": "ORD-8008",
+        "customer_name": "Eldridge",
+        "order_type": "Dine-in",
+        "table_number": 4,
+        "waiter_name": "Roma",
+        "order_date": "05.12.2026",
+        "order_time": "15:00",
+        "status": "Completed",
+        "payment_method": "Card",
+        "discount_percent": 15,
+        "tip_amount": 3.0,
+        "items": [
+            {"dish": "Misty Harbor Salmon", "category": "Main Course", "quantity": 1, "price": 24.00},
+            {"dish": "Coastal Breeze Bruschetta", "category": "Appetizer", "quantity": 1, "price": 7.50},
+            {"dish": "Amber Fields Lemonade", "category": "Beverage", "quantity": 1, "price": 4.00}
+        ]
+    },
+    {
+        "order_id": "ORD-8009",
+        "customer_name": "Sherise",
+        "order_type": "Takeaway",
+        "table_number": null,
+        "waiter_name": null,
+        "order_date": "05.12.2026",
+        "order_time": "17:30",
+        "status": "Completed",
+        "payment_method": "Cash",
+        "discount_percent": 0,
+        "tip_amount": 0.0,
+        "items": [
+            {"dish": "Ivory Peak Cheesecake", "category": "Dessert", "quantity": 2, "price": 7.00},
+            {"dish": "Copper Kettle Coffee", "category": "Beverage", "quantity": 2, "price": 3.50}
+        ]
+    },
+    {
+        "order_id": "ORD-8010",
+        "customer_name": "Shannon",
+        "order_type": "Dine-in",
+        "table_number": 3,
+        "waiter_name": "Tarsha",
+        "order_date": "05.12.2026",
+        "order_time": "17:00",
+        "status": "Completed",
+        "payment_method": "Card",
+        "discount_percent": 0,
+        "tip_amount": 5.0,
+        "items": [
+            {"dish": "Crimson Velvet Steak", "category": "Main Course", "quantity": 1, "price": 28.00},
+            {"dish": "Midnight Truffle Risotto", "category": "Main Course", "quantity": 1, "price": 19.00}
+        ]
+    },
+    {
+        "order_id": "ORD-8011",
+        "customer_name": "Agustin",
+        "order_type": "Dine-in",
+        "table_number": 5,
+        "waiter_name": "Shelby",
+        "order_date": "05.12.2026",
+        "order_time": "19:00",
+        "status": "Completed",
+        "payment_method": "Card",
+        "discount_percent": 0,
+        "tip_amount": 2.5,
+        "items": [
+            {"dish": "Golden Harvest Pasta", "category": "Main Course", "quantity": 1, "price": 16.50},
+            {"dish": "Velvet Ember Soup", "category": "Appetizer", "quantity": 1, "price": 8.00}
+        ]
+    },
+    {
+        "order_id": "ORD-8012",
+        "customer_name": "Michel",
+        "order_type": "Dine-in",
+        "table_number": 1,
+        "waiter_name": "Marty",
+        "order_date": "05.12.2026",
+        "order_time": "18:30",
+        "status": "Completed",
+        "payment_method": "Cash",
+        "discount_percent": 0,
+        "tip_amount": 2.0,
+        "items": [
+            {"dish": "Midnight Truffle Risotto", "category": "Main Course", "quantity": 1, "price": 19.00},
+            {"dish": "Northern Mist Tea", "category": "Beverage", "quantity": 1, "price": 3.00}
+        ]
+    },
+    {
+        "order_id": "ORD-8013",
+        "customer_name": "Reuben",
+        "order_type": "Delivery",
+        "table_number": null,
+        "waiter_name": null,
+        "order_date": "05.12.2026",
+        "order_time": "19:30",
+        "status": "Completed",
+        "payment_method": "Card",
+        "discount_percent": 5,
+        "tip_amount": 0.0,
+        "items": [
+            {"dish": "Misty Harbor Salmon", "category": "Main Course", "quantity": 1, "price": 24.00},
+            {"dish": "Sunset Grove Salad", "category": "Appetizer", "quantity": 1, "price": 9.50},
+            {"dish": "Amber Fields Lemonade", "category": "Beverage", "quantity": 2, "price": 4.00}
+        ]
+    },
+    {
+        "order_id": "ORD-8014",
+        "customer_name": "Chung",
+        "order_type": "Dine-in",
+        "table_number": 2,
+        "waiter_name": "Donn",
+        "order_date": "05.12.2026",
+        "order_time": "19:00",
+        "status": "Completed",
+        "payment_method": "Card",
+        "discount_percent": 0,
+        "tip_amount": 3.5,
+        "items": [
+            {"dish": "Crimson Velvet Steak", "category": "Main Course", "quantity": 1, "price": 28.00},
+            {"dish": "Ivory Peak Cheesecake", "category": "Dessert", "quantity": 1, "price": 7.00}
+        ]
+    },
+    {
+        "order_id": "ORD-8015",
+        "customer_name": "Harry",
+        "order_type": "Dine-in",
+        "table_number": 6,
+        "waiter_name": "Kay",
+        "order_date": "05.12.2026",
+        "order_time": "20:00",
+        "status": "Completed",
+        "payment_method": "Cash",
+        "discount_percent": 0,
+        "tip_amount": 4.0,
+        "items": [
+            {"dish": "Golden Harvest Pasta", "category": "Main Course", "quantity": 2, "price": 16.50},
+            {"dish": "Amber Orchard Tiramisu", "category": "Dessert", "quantity": 1, "price": 7.50},
+            {"dish": "Copper Kettle Coffee", "category": "Beverage", "quantity": 2, "price": 3.50}
+        ]
+    },
+    {
+        "order_id": "ORD-8016",
+        "customer_name": "Bud",
+        "order_type": "Dine-in",
+        "table_number": 3,
+        "waiter_name": "Jere",
+        "order_date": "05.12.2026",
+        "order_time": "20:30",
+        "status": "Completed",
+        "payment_method": "Card",
+        "discount_percent": 0,
+        "tip_amount": 2.5,
+        "items": [
+            {"dish": "Misty Harbor Salmon", "category": "Main Course", "quantity": 1, "price": 24.00},
+            {"dish": "Coastal Breeze Bruschetta", "category": "Appetizer", "quantity": 1, "price": 7.50}
+        ]
+    }
+]
