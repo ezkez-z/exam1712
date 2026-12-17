@@ -1,0 +1,18 @@
+{
+    "total_completed_revenue": 495.85,
+    "most_popular_dine_in_dish": {
+        "dish": "Golden Harvest Pasta",
+        "category": "Main Course",
+        "quantity": 5
+    },
+    "top_waiter_by_tips": {
+        "waiter_name": "Donn",
+        "total_tips": 8.0
+    },
+    "average_price_by_category": {
+        "Main Course": 22.46,
+        "Beverage": 3.56,
+        "Appetizer": 8.5,
+        "Dessert": 7.2
+    }
+}
